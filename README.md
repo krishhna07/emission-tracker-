@@ -40,7 +40,7 @@ A modern, high-performance Flutter application designed to track, calculate, and
     flutter run
     ```
 
-## 📸 Screenshots
+
 
 *(Add your screenshots here)*
 
