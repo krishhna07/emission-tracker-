@@ -40,10 +40,6 @@ A modern, high-performance Flutter application designed to track, calculate, and
     flutter run
     ```
 
-
-
-*(Add your screenshots here)*
-
 ## 🛡️ License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
